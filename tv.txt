@@ -2,30 +2,40 @@
 TVBS新聞,http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
 TVBS新聞,http://50.7.38.210:8072/tvbs_n/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=aeb784b1c69b56b185406e99a456d29d
 TVBS新聞,https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
-台視新聞 HD,http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
-台視新聞 HD,http://38.64.72.148:80/hls/modn/list/4013/chunklist0.m3u8
-台視新聞 HD,http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8
+TVBS新聞(Youtube),https://www.youtube.com/watch?v=m_dhMSvUCIc
+台視新聞,http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
+台視新聞,http://38.64.72.148:80/hls/modn/list/4013/chunklist0.m3u8
+台視新聞,http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8
 台視新聞,http://38.64.72.148:80/hls/modn/list/4013/chunklist0.m3u8?blog.ntnas.top
+台視新聞(Youtube),https://www.youtube.com/watch?v=9iRAqBMakXY
 年代新聞,http://211.23.114.106:8501/http/60.251.39.91:8081/hls/67/809/ch27.m3u8
 年代新聞,http://211.23.114.106:8517/http/60.251.39.91:8081/hls/67/809/ch27.m3u8
 東森新聞,http://50.7.38.210:8072/ettvnews/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=a0596cb1ee5d7e49fc660ba5983f8cef
 東森新聞,https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
+東森新聞(Youtube),https://www.youtube.com/watch?v=V1p33hqPrUk
 民視新聞 HD,http://38.64.72.148/hls/modn/list/4012/chunklist0.m3u8
 民視新聞 HD,https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8
 民視新聞 HD,http://38.64.72.148/hls/modn/list/4012/playlist.m3u8
 民視新聞 HD,http://38.64.72.148:80/hls/modn/list/4012/chunklist0.m3u8
+民視新聞(Youtube),https://www.youtube.com/watch?v=ylYJSBUgaMA
 三立新聞,https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8
 三立新聞,https://d2jc41c1shgcol.cloudfront.net/live/setnewsrtmp/playlist.m3u8
+三立新聞(Youtube),https://www.youtube.com/watch?v=yeYC0mbSIOo
 中視新聞,https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8
 華視新聞,https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8
 華視新聞,http://38.64.72.148/hls/modn/list/4025/playlist.m3u8
+華視新聞(Youtube),https://www.youtube.com/watch?v=wM0g8EoUZ_E
+公視新聞(Youtube),https://www.youtube.com/watch?v=hg4nYb3jE9A&pp=ygUM5paw6IGe55u05pKt
 年代新聞,http://50.7.38.210:8072/niandainews_twn/playlist.m3u8
 非凡新聞,http://167.88.62.43:64018/0.ts
+寰宇新聞(Youtube),https://www.youtube.com/watch?v=w87VGpgd90U&pp=ygUM5paw6IGe55u05pKt
+東森財經新聞(Youtube),https://www.youtube.com/watch?v=1I2iq41Akmo&pp=ygUM5paw6IGe55u05pKt
 台視 HD,http://91.226.96.110:5555/TTV/index.m3u8
 中視菁采,http://167.88.62.43:64009/0.ts
 中視經典,http://167.88.62.43:64008/0.ts
 民視 HD,http://220.134.196.147:9574/ch49.m3u8
 公視,http://50.7.38.210:8072/ctv_taiwan/playlist.m3u8?tid=m33b41eb996d0&ct=18336&tsum=ea5304d5140e9a3d2a32aece896feeed
+公視(Youtube),https://www.youtube.com/watch?v=C6gYqSHLRw4&pp=ygUM5paw6IGe55u05pKt
 TVBS亞洲,http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8
 TVBS亞洲,http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
 八大第一台,http://50.7.38.210:8072/badafirst/playlist.m3u8
